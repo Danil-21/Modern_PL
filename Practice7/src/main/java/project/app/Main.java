@@ -25,8 +25,7 @@ public class Main {
         while (choice != 0) {
             showMenu();
 
-            System.out.print("Выберите пункт: ");
-            choice = scanner.nextInt();
+            choice = readInt("Выберите пункт: ");
 
             switch (choice) {
                 case 1:
@@ -76,8 +75,8 @@ public class Main {
         System.out.println("5. Демонстрация ООП (ПР_4)");
         System.out.println("6. Сортировка сохранённых фигур (ПР_5)");
         System.out.println("7. Сформировать отчёт по фигурам (ПР_6)");
-        System.out.println("8. Найти фигуру по номеру");
-        System.out.println("9. Найти фигуру по типу");
+        System.out.println("8. Найти фигуру по номеру (ПР_7)");
+        System.out.println("9. Найти фигуру по типу (ПР_7)");
         System.out.println("0. Выход");
     }
 
